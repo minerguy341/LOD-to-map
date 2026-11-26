@@ -1,0 +1,8 @@
+{
+  "key.categories.lodtomap": "LOD to Map",
+  "key.lodtomap.open_preview": "Open LOD preview",
+  "key.lodtomap.toggle": "Toggle LOD map filling",
+  "lodtomap.msg.enabled": "LOD map filling enabled",
+  "lodtomap.msg.disabled": "LOD map filling disabled",
+  "lodtomap.preview.title": "LOD to Map preview"
+}
